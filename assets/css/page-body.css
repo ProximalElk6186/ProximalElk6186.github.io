@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+
+p, a, ol > li, body {
+    font-family: "Concert One", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 16pt;
+    color: rgb(0, 0, 0);
+}
+
+h2 {
+    font-family: "Concert One", sans-serif;
+    font-size: 24pt;
+    margin-bottom: -16px;
+}
+
+div.section.glass {
+    padding: 1px 32px;
+    margin: auto;
+    width: 80vw;
+}
+
+div.section.glass > ul {
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.005);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    line-height: 1ch;
+    padding-left: 54px;
+}
+
+div.section.glass > ul > li {
+    position: relative;
+    margin-top: -8px;
+    margin-left: -16px;
+}
+
+ol > li {
+    font-size: 12pt;
+}

@@ -1,0 +1,39 @@
+.navbar {
+    position: sticky;
+    top: 0px;
+    z-index: 16;
+    margin: -8px -8px -0px -8px;
+    font-size: 24pt;
+}
+
+.navbar > ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar > ul > li > a {
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 24px;
+    transition: ease-in-out 0.1s;
+    height: 64px;
+    font-size: 24pt;
+}
+
+.navbar > ul > li > a:hover {
+    background: rgba(255, 255, 255, 0.23);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.navbar > ul > li > a > p {
+    font-size: 24pt;
+    height: 16px;
+    position: relative;
+    top: -20px;
+}

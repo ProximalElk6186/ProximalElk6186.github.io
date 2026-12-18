@@ -1,0 +1,7 @@
+html {
+    background: #833AB4;
+    background: linear-gradient(137deg, rgb(127, 53, 175) 0%, rgb(249, 55, 97) 31%, rgb(255, 138, 28) 60%, rgb(200, 250, 19) 100%);
+    height: auto;
+    background-attachment: fixed;
+    background-size: cover;
+}
